@@ -43,6 +43,6 @@
   <script src="/assets/js/vendor/ScrollTrigger.min.js"></script>
   <script src="/assets/js/vendor/SplitText.min.js"></script>
   <script src="/assets/js/vendor/lenis.min.js"></script>
-  <script src="/assets/js/main.js"></script>
+  <script src="/assets/js/main.js?v=<?php echo filemtime(__DIR__ . "/../assets/js/main.js"); ?>"></script>
 </body>
 </html>
