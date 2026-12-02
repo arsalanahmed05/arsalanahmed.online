@@ -132,7 +132,7 @@
       .from('.hero-role', { y: 20, opacity: 0, duration: 0.8, ease: 'power3.out' }, 0.5)
       .from(words, { yPercent: 100, opacity: 0, rotate: 4, duration: 1, ease: 'expo.out', stagger: 0.1 }, 0.55)
       .from('.hero-right > *', { y: 30, opacity: 0, duration: 0.9, ease: 'power3.out', stagger: 0.1 }, 0.8)
-      .from('.nav', { y: -30, opacity: 0, duration: 0.8, ease: 'power3.out' }, 0.8)
+      .from('.nav', { opacity: 0, duration: 0.8, ease: 'power2.out', clearProps: 'opacity' }, 0.8)
       .from('.hero-scroll', { opacity: 0, duration: 0.6 }, 1.2);
     return tl;
   }
@@ -146,7 +146,7 @@
     gsap.from('.page-intro, .section-label', { y: 24, opacity: 0, duration: 0.9, ease: 'power3.out', delay: 0.5, stagger: 0.08 });
     gsap.from('.about-photo', { clipPath: 'inset(100% 0 0 0)', duration: 1.4, ease: 'expo.inOut', delay: 0.1 });
     gsap.from('.contact-form', { y: 60, opacity: 0, duration: 1.1, ease: 'expo.out', delay: 0.4 });
-    gsap.from('.nav', { y: -30, opacity: 0, duration: 0.8, ease: 'power3.out' });
+    gsap.from('.nav', { opacity: 0, duration: 0.8, ease: 'power2.out', clearProps: 'opacity' });
   }
 
   /* ---------- draw an SVG stroke ---------- */

@@ -162,7 +162,7 @@ section { position: relative; }
 }
 .hero-name {
   position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center;
-  font: clamp(90px, 21vw, 360px)/.82 var(--display); text-transform: uppercase; letter-spacing: -.01em;
+  font: clamp(90px, min(21vw, 36vh), 360px)/.82 var(--display); text-transform: uppercase; letter-spacing: -.01em;
   pointer-events: none; padding-bottom: 8vh;
 }
 .hero-name .hn-line { display: block; color: #1d1d1d; }
@@ -172,7 +172,7 @@ section { position: relative; }
 
 .hero-photo {
   position: absolute; left: 50%; bottom: 0; z-index: 1;
-  width: min(62vh, 640px); transform: translateX(-50%);
+  width: min(60vh, 640px); transform: translateX(-50%);
   -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 9%, #000 70%, transparent 100%);
   mask-image: linear-gradient(to bottom, transparent 0, #000 9%, #000 70%, transparent 100%);
 }
