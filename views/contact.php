@@ -56,6 +56,7 @@
 
     <!-- spam trap: keep hidden -->
     <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off">
+    <input type="hidden" name="ts" value="">
 
     <button type="submit" class="btn btn-light magnetic" data-cursor="Send">Send brief</button>
     <p class="form-status" role="status"></p>

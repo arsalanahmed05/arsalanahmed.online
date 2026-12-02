@@ -71,6 +71,8 @@
   /* ---------- contact form ---------- */
   const form = $('.contact-form');
   if (form) {
+    const ts = form.querySelector('[name=ts]');
+    if (ts) ts.value = Date.now();
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       const status = $('.form-status', form);
@@ -80,7 +82,7 @@
         const res = await fetch(form.action, { method: 'POST', body: new FormData(form) });
         const data = await res.json();
         status.textContent = data.msg;
-        if (data.ok) form.reset();
+        if (data.ok) { form.reset(); if (ts) ts.value = Date.now(); }
       } catch (err) {
         status.textContent = 'Could not send right now. Please email info@arsalanahmed.online directly.';
       }
